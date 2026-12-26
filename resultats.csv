@@ -1,0 +1,4 @@
+modele,accuracy,precision,rappel,f1,attaques_ratees,fausses_alertes
+baseline,0.535,0.0,0.0,0.0,11726,0
+regression_logistique,0.972,0.977,0.964,0.97,427,270
+random_forest,0.999,0.999,0.998,0.999,19,7
